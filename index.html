@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design Point | Creative Designs. Powerful Brands.</title>
+  <meta name="description" content="Design Point is a graphic design brand offering logo design, brand identity, social media design, posters, flyers and marketing graphics. Creative Designs. Powerful Brands.">
+  <meta name="theme-color" content="#0B1020">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/logo/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/logo/favicon-180.png">
+
+  <meta property="og:title" content="Design Point | Creative Designs. Powerful Brands.">
+  <meta property="og:description" content="Logo design, brand identity, social media, posters and marketing graphics.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo/design-point-logo-800.jpg">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Design Point, home">
+        <img class="brand-logo" src="assets/logo/design-point-mark-256.jpg" width="44" height="44" alt="Design Point logo">
+        <span class="brand-name">Design Point</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Graphic Design Brand</p>
+          <h1 id="hero-title">Design that gives your brand a <span class="accent">powerful</span> first impression.</h1>
+          <p class="lead">Logos, brand identities, social media posts, posters, flyers and marketing graphics, designed with care by Design Point.</p>
+          <p class="tagline">Creative Designs. Powerful Brands.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#portfolio">View My Work</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-logo" aria-hidden="false">
+          <img src="assets/logo/design-point-logo-800.jpg" width="520" height="520" alt="Official Design Point logo: a white geometric symbol on a blue background">
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Portfolio</p>
+          <h2 id="portfolio-title">Selected work</h2>
+          <p class="section-sub">Browse by category. Cards marked <strong>Placeholder</strong> are empty slots waiting for real project images.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter portfolio by category" id="filters">
+          <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="logo" aria-pressed="false">Logo Design</button>
+          <button class="filter" data-filter="brand" aria-pressed="false">Brand Identity</button>
+          <button class="filter" data-filter="social" aria-pressed="false">Social Media Design</button>
+          <button class="filter" data-filter="poster" aria-pressed="false">Posters</button>
+          <button class="filter" data-filter="marketing" aria-pressed="false">Marketing Graphics</button>
+        </div>
+
+        <div class="grid" id="portfolioGrid" aria-live="polite"></div>
+        <noscript><p class="notice">Please enable JavaScript to browse the portfolio gallery.</p></noscript>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-alt" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">What Design Point offers</h2>
+          <p class="section-sub">Pick a service to start an enquiry. Every project begins with a conversation.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">01</div>
+            <h3>Logo Design</h3>
+            <p>A clear, memorable logo that represents your business or idea.</p>
+            <a class="card-link" href="#contact" data-service="Logo Design">Enquire about this service</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">02</div>
+            <h3>Brand Identity Design</h3>
+            <p>Consistent colours, typography and visual style so your brand looks unified everywhere.</p>
+            <a class="card-link" href="#contact" data-service="Brand Identity Design">Enquire about this service</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">03</div>
+            <h3>Social Media Post Design</h3>
+            <p>Eye-catching post designs made to fit your brand and your platforms.</p>
+            <a class="card-link" href="#contact" data-service="Social Media Post Design">Enquire about this service</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">04</div>
+            <h3>Poster and Flyer Design</h3>
+            <p>Print-ready posters and flyers for events, offers and announcements.</p>
+            <a class="card-link" href="#contact" data-service="Poster and Flyer Design">Enquire about this service</a>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">05</div>
+            <h3>Marketing and Promotional Graphics</h3>
+            <p>Graphics that support campaigns, promotions and everyday marketing.</p>
+            <a class="card-link" href="#contact" data-service="Marketing and Promotional Graphics">Enquire about this service</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">About Design Point</h2>
+          <p>Design Point is a graphic design brand focused on helping businesses and individuals look professional and stand out.</p>
+          <p class="tagline-big">Creative Designs. Powerful Brands.</p>
+          <p>From a first logo to a full set of marketing graphics, the goal is simple: clear, well-crafted design that suits your brand.</p>
+          <!-- PLACEHOLDER: add your own short biography here if you want one. -->
+          <p class="placeholder-note">Personal biography: placeholder. Add your own text here (see README.md).</p>
+        </div>
+        <div class="about-logo">
+          <img src="assets/logo/design-point-mark-512.png" width="320" height="320" loading="lazy" alt="Design Point logo symbol">
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's work together</h2>
+          <p class="section-sub">Reach Design Point directly, or send a message with the form.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-methods">
+            <div class="method">
+              <span class="method-label">Email</span>
+              <a class="method-value" href="mailto:haroonmasoud332@gmail.com">haroonmasoud332@gmail.com</a>
+              <a class="btn btn-small btn-primary" href="mailto:haroonmasoud332@gmail.com">Send Email</a>
+            </div>
+            <div class="method">
+              <span class="method-label">WhatsApp</span>
+              <a class="method-value" href="https://wa.me/93747593780" target="_blank" rel="noopener">+93747593780</a>
+              <a class="btn btn-small btn-whatsapp" href="https://wa.me/93747593780" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            </div>
+            <div class="method">
+              <span class="method-label">Contact number</span>
+              <a class="method-value" href="tel:+93765871709">+93765871709</a>
+              <a class="btn btn-small btn-ghost-light" href="tel:+93765871709">Call Now</a>
+            </div>
+          </div>
+
+          <form class="form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+              <p class="error" id="name-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="error" id="email-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="service">Service required <span aria-hidden="true">*</span></label>
+              <select id="service" name="service" required aria-describedby="service-error">
+                <option value="">Select a service</option>
+                <option>Logo Design</option>
+                <option>Brand Identity Design</option>
+                <option>Social Media Post Design</option>
+                <option>Poster and Flyer Design</option>
+                <option>Marketing and Promotional Graphics</option>
+                <option>Other / Not sure yet</option>
+              </select>
+              <p class="error" id="service-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+              <p class="error" id="message-error" role="alert"></p>
+            </div>
+            <!-- Honeypot field for spam bots: humans never see it -->
+            <div class="hp" aria-hidden="true"><label>Leave empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+
+            <button class="btn btn-primary btn-block" type="submit" id="submitBtn">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            <p class="form-note" id="formNote"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home" aria-label="Design Point, back to top">
+        <img class="brand-logo" src="assets/logo/design-point-mark-256.jpg" width="44" height="44" loading="lazy" alt="Design Point logo">
+        <span class="brand-name">Design Point</span>
+      </a>
+      <p class="footer-tag">Creative Designs. Powerful Brands.</p>
+      <ul class="footer-contact">
+        <li><a href="mailto:haroonmasoud332@gmail.com">haroonmasoud332@gmail.com</a></li>
+        <li><a href="https://wa.me/93747593780" target="_blank" rel="noopener">WhatsApp: +93747593780</a></li>
+        <li><a href="tel:+93765871709">Call: +93765871709</a></li>
+      </ul>
+      <p class="copyright">&copy; <span id="year">2026</span> Design Point. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
